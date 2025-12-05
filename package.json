@@ -15,7 +15,7 @@
   },
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "git+https://github.com/opsworld30/feishu-mcp-server.git"
   },
   "type": "module",
   "main": "dist/index.js",

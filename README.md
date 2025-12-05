@@ -155,7 +155,7 @@
 1. 克隆仓库
 
 ```bash
-git clone https://github.com/your-username/feishu-mcp-server.git
+git clone https://github.com/opsworld30/feishu-mcp-server.git
 cd feishu-mcp-server
 ```
 
